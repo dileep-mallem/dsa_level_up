@@ -6,7 +6,7 @@ class Solution:
             freq[i]=freq.get(i,0) + 1 
         
         count=0
-        res=""
+        
         for i,v in freq.items() : 
             if v==1 : 
                 count +=1 
